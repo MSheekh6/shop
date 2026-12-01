@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collections | London Watch Klub</title>
+  <meta name="description" content="Explore our curated collection of luxury timepieces from the world's finest watchmakers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="top-banner">Complimentary servicing on all purchases over £5,000 &mdash; <a href="collections.html">Explore the collection</a></div>
+
+  <header class="header"><div class="container">
+    <a href="index.html" class="logo"><span class="logo-main">London Watch Klub</span><span class="logo-sub">Est. London &bull; Fine Timepieces</span></a>
+    <nav class="nav-main">
+      <a href="index.html">Home</a><a href="collections.html" class="active">Collections</a><a href="about.html">Our Story</a><a href="guides.html">Watch Guides</a><a href="customer-care.html">Customer Care</a><a href="stores.html">Boutiques</a><a href="appointment.html">Book Appointment</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#" title="Search"><i class="fas fa-search"></i></a><a href="#" title="Account"><i class="fas fa-user"></i></a><a href="#" title="Wishlist"><i class="fas fa-heart"></i></a>
+      <button class="mobile-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </div></header>
+
+  <section class="page-header"><div class="container text-center">
+    <span class="section-subtitle">Our Timepieces</span>
+    <h1>Collections</h1>
+    <p>Browse our meticulously curated selection of luxury watches, each one hand-selected and authenticated by our master horologists.</p>
+  </div></section>
+
+  <!-- Brand Jump Nav -->
+  <section style="padding:2rem 0 0;"><div class="container text-center">
+    <div style="display:flex;gap:0.8rem;flex-wrap:wrap;justify-content:center;">
+      <a href="#rolex" class="btn btn-sm btn-outline">Rolex</a>
+      <a href="#patek" class="btn btn-sm btn-outline">Patek Philippe</a>
+      <a href="#ap" class="btn btn-sm btn-outline">Audemars Piguet</a>
+    </div>
+  </div></section>
+
+  <!-- Rolex -->
+  <section id="rolex"><div class="container">
+    <div class="text-center" style="margin-bottom:1rem;">
+      <span class="section-subtitle">Swiss Precision</span>
+      <h2 class="section-title">Rolex</h2>
+    </div>
+    <div style="display:flex;gap:0.8rem;flex-wrap:wrap;justify-content:center;margin-bottom:2.5rem;">
+      <button class="btn btn-sm btn-primary collection-filter-btn" onclick="LHC.filterByCollection('rolex','all',this)">All</button>
+      <button class="btn btn-sm btn-outline collection-filter-btn" onclick="LHC.filterByCollection('rolex','Submariner',this)">Submariner</button>
+      <button class="btn btn-sm btn-outline collection-filter-btn" onclick="LHC.filterByCollection('rolex','Daytona',this)">Daytona</button>
+      <button class="btn btn-sm btn-outline collection-filter-btn" onclick="LHC.filterByCollection('rolex','GMT-Master II',this)">GMT-Master II</button>
+      <button class="btn btn-sm btn-outline collection-filter-btn" onclick="LHC.filterByCollection('rolex','Datejust',this)">Datejust</button>
+    </div>
+    <div class="collection-scroll" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:2rem;">
+      <a href="#" class="product-card" data-collection="Submariner"><div class="product-badge">Bestseller</div><div class="product-image"><img src="https://londonprestigejewellers.com/wp-content/plugins/lpj-storefront/assets/watches/Instagram-post-16-600.webp?v=1.2.9" alt="Rolex Submariner Date 41mm" loading="lazy"><div class="product-overlay"><span class="btn btn-sm btn-primary">View Details</span></div></div><div class="product-info"><div class="product-brand">Rolex</div><div class="product-name">Submariner Date 41mm</div><div class="product-desc">Oystersteel</div><div class="product-price">£11,850</div></div></a>
+      <a href="#" class="product-card" data-collection="Daytona"><div class="product-badge">Bestseller</div><div class="product-image"><img src="https://londonprestigejewellers.com/wp-content/plugins/lpj-storefront/assets/watches/lpj-126500ln-black-600.webp?v=1.2.9" alt="Rolex Daytona Steel Black" loading="lazy"><div class="product-overlay"><span class="btn btn-sm btn-primary">View Details</span></div></div><div class="product-info"><div class="product-brand">Rolex</div><div class="product-name">Daytona Steel Black</div><div class="product-desc">Oystersteel</div><div class="product-price">£23,500</div></div></a>
+      <a href="#" class="product-card" data-collection="GMT-Master II"><div class="product-badge">New</div><div class="product-image"><img src="https://londonprestigejewellers.com/wp-content/plugins/lpj-storefront/assets/watches/Instagram-post-15-600.webp?v=1.2.9" alt="Rolex GMT-Master II Batman" loading="lazy"><div class="product-overlay"><span class="btn btn-sm btn-primary">View Details</span></div></div><div class="product-info"><div class="product-brand">Rolex</div><div class="product-name">GMT-Master II Batman</div><div class="product-desc">Oystersteel</div><div class="product-price">£13,950</div></div></a>
+      <a href="#" class="product-card" data-collection="Datejust"><div class="product-image"><img src="https://londonprestigejewellers.com/wp-content/plugins/lpj-storefront/assets/watches/m126331-0016-600.webp?v=1.2.9" alt="Rolex Datejust 41 Steel and Rose Wimbledon Dial" loading="lazy"><div class="product-overlay"><span class="btn btn-sm btn-primary">View Details</span></div></div><div class="product-info"><div class="product-brand">Rolex</div><div class="product-name">Datejust 41 Steel + Rose Wimbledon Dial</div><div class="product-desc">Steel and rose gold</div><div class="product-price">£13,500</div></div></a>
+    </div>
+  </div></section>
+
+  <!-- Patek Philippe -->
+  <section id="patek" class="bg-off-white"><div class="container">
+    <div class="text-center" style="margin-bottom:1rem;">
+      <span class="section-subtitle">Generational Craft</span>
+      <h2 class="section-title">Patek Philippe</h2>
+    </div>
+    <div style="display:flex;gap:0.8rem;flex-wrap:wrap;justify-content:center;margin-bottom:2.5rem;">
+      <button class="btn btn-sm btn-primary collection-filter-btn" onclick="LHC.filterByCollection('patek','all',this)">All</button>
+      <button class="btn btn-sm btn-outline collection-filter-btn" onclick="LHC.filterByCollection('patek','Nautilus',this)">Nautilus</button>
+      <button class="btn btn-sm btn-outline collection-filter-btn" onclick="LHC.filterByCollection('patek','Aquanaut',this)">Aquanaut</button>
+    </div>
+    <div class="collection-scroll" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:2rem;">
+      <a href="#" class="product-card" data-collection="Nautilus"><div class="product-badge">Rare</div><div class="product-image"><img src="https://londonprestigejewellers.com/wp-content/plugins/lpj-storefront/assets/watches/Instagram-post-30-600.webp?v=1.2.9" alt="Patek Philippe Nautilus 5711 Stainless Steel" loading="lazy"><div class="product-overlay"><span class="btn btn-sm btn-primary">View Details</span></div></div><div class="product-info"><div class="product-brand">Patek Philippe</div><div class="product-name">Nautilus 5711 Stainless Steel</div><div class="product-desc">Stainless steel</div><div class="product-price">£92,500</div></div></a>
+      <a href="#" class="product-card" data-collection="Nautilus"><div class="product-image"><img src="https://londonprestigejewellers.com/wp-content/plugins/lpj-storefront/assets/watches/Instagram-post-26-600.webp?v=1.2.9" alt="Patek Philippe Nautilus 5712 Steel" loading="lazy"><div class="product-overlay"><span class="btn btn-sm btn-primary">View Details</span></div></div><div class="product-info"><div class="product-brand">Patek Philippe</div><div class="product-name">Nautilus 5712 Steel</div><div class="product-desc">Steel</div><div class="product-price">£110,000</div></div></a>
+      <a href="#" class="product-card" data-collection="Aquanaut"><div class="product-badge">New</div><div class="product-image"><img src="https://londonprestigejewellers.com/wp-content/plugins/lpj-storefront/assets/watches/lpj-5167a-600.webp?v=1.2.9" alt="Patek Philippe Aquanaut Steel" loading="lazy"><div class="product-overlay"><span class="btn btn-sm btn-primary">View Details</span></div></div><div class="product-info"><div class="product-brand">Patek Philippe</div><div class="product-name">Aquanaut Steel</div><div class="product-desc">Steel</div><div class="product-price">£62,750</div></div></a>
+      <a href="#" class="product-card" data-collection="Nautilus"><div class="product-badge">Rare</div><div class="product-image"><img src="https://londonprestigejewellers.com/wp-content/plugins/lpj-storefront/assets/watches/lpj-5811-1g-600.webp?v=1.2.9" alt="Patek Philippe Nautilus 5811 White Gold Blue" loading="lazy"><div class="product-overlay"><span class="btn btn-sm btn-primary">View Details</span></div></div><div class="product-info"><div class="product-brand">Patek Philippe</div><div class="product-name">Nautilus 5811/1G White Gold Blue</div><div class="product-desc">White gold</div><div class="product-price">£159,500</div></div></a>
+    </div>
+  </div></section>
+
+  <!-- Audemars Piguet -->
+  <section id="ap"><div class="container">
+    <div class="text-center" style="margin-bottom:1rem;">
+      <span class="section-subtitle">Bold &amp; Original</span>
+      <h2 class="section-title">Audemars Piguet</h2>
+    </div>
+    <div style="display:flex;gap:0.8rem;flex-wrap:wrap;justify-content:center;margin-bottom:2.5rem;">
+      <button class="btn btn-sm btn-primary collection-filter-btn" onclick="LHC.filterByCollection('ap','all',this)">All</button>
+      <button class="btn btn-sm btn-outline collection-filter-btn" onclick="LHC.filterByCollection('ap','Royal Oak',this)">Royal Oak</button>
+      <button class="btn btn-sm btn-outline collection-filter-btn" onclick="LHC.filterByCollection('ap','Chronograph',this)">Chronograph</button>
+    </div>
+    <div class="collection-scroll" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:2rem;">
+      <a href="#" class="product-card" data-collection="Royal Oak"><div class="product-badge">Bestseller</div><div class="product-image"><img src="https://londonprestigejewellers.com/wp-content/plugins/lpj-storefront/assets/watches/Instagram-post-33-600.webp?v=1.2.9" alt="Audemars Piguet Royal Oak 41mm Grey" loading="lazy"><div class="product-overlay"><span class="btn btn-sm btn-primary">View Details</span></div></div><div class="product-info"><div class="product-brand">Audemars Piguet</div><div class="product-name">Royal Oak 41mm Grey</div><div class="product-desc">Stainless steel</div><div class="product-price">£31,500</div></div></a>
+      <a href="#" class="product-card" data-collection="Chronograph"><div class="product-badge">New</div><div class="product-image"><img src="https://londonprestigejewellers.com/wp-content/plugins/lpj-storefront/assets/watches/lpj-26240st-green-600.webp?v=1.2.9" alt="Audemars Piguet Royal Oak Chronograph Green" loading="lazy"><div class="product-overlay"><span class="btn btn-sm btn-primary">View Details</span></div></div><div class="product-info"><div class="product-brand">Audemars Piguet</div><div class="product-name">Royal Oak Chronograph Green</div><div class="product-desc">Stainless steel, green dial</div><div class="product-price">£45,000</div></div></a>
+      <a href="#" class="product-card" data-collection="Royal Oak"><div class="product-image"><img src="https://londonprestigejewellers.com/wp-content/plugins/lpj-storefront/assets/watches/Instagram-post-33-600.webp?v=1.2.9" alt="Audemars Piguet Royal Oak 41mm Black" loading="lazy"><div class="product-overlay"><span class="btn btn-sm btn-primary">View Details</span></div></div><div class="product-info"><div class="product-brand">Audemars Piguet</div><div class="product-name">Royal Oak 41mm Black</div><div class="product-desc">Stainless steel</div><div class="product-price">£26,500</div></div></a>
+      <a href="#" class="product-card" data-collection="Chronograph"><div class="product-badge">Rare</div><div class="product-image"><img src="https://londonprestigejewellers.com/wp-content/plugins/lpj-storefront/assets/watches/Instagram-post-35-600.webp?v=1.2.9" alt="Audemars Piguet Royal Oak Rose Gold Chronograph" loading="lazy"><div class="product-overlay"><span class="btn btn-sm btn-primary">View Details</span></div></div><div class="product-info"><div class="product-brand">Audemars Piguet</div><div class="product-name">Royal Oak Rose Gold Chronograph</div><div class="product-desc">Rose gold</div><div class="product-price">£63,000</div></div></a>
+    </div>
+  </div></section>
+
+  <!-- Bespoke CTA -->
+  <section class="cta-banner text-center"><div class="container">
+    <span class="section-subtitle">Bespoke Sourcing</span>
+    <h2>Can't Find What You're Looking For?</h2>
+    <p>Our horologists can source any timepiece worldwide. Share your dream watch and we'll make it happen.</p>
+    <a href="appointment.html" class="btn btn-primary">Request a Search</a>
+  </div></section>
+
+  <footer class="footer"><div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo-main">London Watch Klub</div><span class="logo-sub">Est. London &bull; Fine Timepieces</span><p>Curated luxury watches, thoughtful service, and expert horological guidance.</p><div class="footer-social"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-tiktok"></i></a><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div>
+      <div><h4>Collections</h4><ul><li><a href="collections.html">Dress Watches</a></li><li><a href="collections.html">Sport Watches</a></li><li><a href="collections.html">Diamond Watches</a></li><li><a href="collections.html">Complications</a></li><li><a href="collections.html">Vintage &amp; Pre-Owned</a></li></ul></div>
+      <div><h4>About</h4><ul><li><a href="about.html">Our Story</a></li><li><a href="about.html">Our Team</a></li><li><a href="about.html">Careers</a></li><li><a href="about.html">Press</a></li></ul></div>
+      <div><h4>Customer Care</h4><ul><li><a href="customer-care.html">Contact Us</a></li><li><a href="customer-care.html">FAQs</a></li><li><a href="customer-care.html">Delivery</a></li><li><a href="customer-care.html">Returns</a></li><li><a href="stores.html">Boutiques</a></li></ul></div>
+      <div><h4>Visit Us</h4><p style="color:rgba(255,255,255,0.5);font-size:0.88rem;">47 New Bond Street<br>Mayfair, London W1S 1DE<br><br>(+44 7447743370)<br>hello@londonwatchklub.com</p></div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 London Watch Klub. All Rights Reserved.</p>
+      <div class="footer-bottom-links"><a href="privacy.html">Privacy</a><a href="cookies.html">Cookies</a><a href="terms.html">Terms</a></div>
+    </div>
+  </div></footer>
+  <script src="js/main.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

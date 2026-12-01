@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Care | London Watch Klub</title>
+  <meta name="description" content="Get in touch with our expert team. Contact information, FAQs, delivery, returns, and servicing enquiries.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="top-banner">Complimentary servicing on all purchases over £5,000 &mdash; <a href="collections.html">Explore the collection</a></div>
+
+  <header class="header"><div class="container">
+    <a href="index.html" class="logo"><span class="logo-main">London Watch Klub</span><span class="logo-sub">Est. London &bull; Fine Timepieces</span></a>
+    <nav class="nav-main">
+      <a href="index.html">Home</a><a href="collections.html">Collections</a><a href="about.html">Our Story</a><a href="guides.html">Watch Guides</a><a href="customer-care.html" class="active">Customer Care</a><a href="stores.html">Boutiques</a><a href="appointment.html">Book Appointment</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#" title="Search"><i class="fas fa-search"></i></a><a href="#" title="Account"><i class="fas fa-user"></i></a><a href="#" title="Wishlist"><i class="fas fa-heart"></i></a>
+      <button class="mobile-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </div></header>
+
+  <section class="page-header"><div class="container text-center">
+    <span class="section-subtitle">We're Here to Help</span>
+    <h1>Customer Care</h1>
+    <p>Our dedicated team is available to assist you with any query, from product advice to after-sales support.</p>
+  </div></section>
+
+  <!-- Quick Contact -->
+  <section><div class="container">
+    <div class="features-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
+      <div class="feature-card text-center"><div class="feature-icon"><i class="fas fa-phone"></i></div><h4>Call Us</h4><p>(+44 7447743370)<br><small style="color:var(--color-text-light);">Mon–Sat 9am–6pm</small></p></div>
+      <div class="feature-card text-center"><div class="feature-icon"><i class="fas fa-envelope"></i></div><h4>Email Us</h4><p>hello@londonwatchklub.com<br><small style="color:var(--color-text-light);">Response within 24 hours</small></p></div>
+      <div class="feature-card text-center"><div class="feature-icon"><i class="fas fa-comments"></i></div><h4>Live Chat</h4><p>Available on our website<br><small style="color:var(--color-text-light);">Mon–Fri 9am–5pm</small></p></div>
+      <div class="feature-card text-center"><div class="feature-icon"><i class="fas fa-video"></i></div><h4>Virtual Consultation</h4><p><a href="appointment.html" style="color:var(--color-accent);">Book online →</a><br><small style="color:var(--color-text-light);">Free 30-minute sessions</small></p></div>
+    </div>
+  </div></section>
+
+  <!-- Contact Form -->
+  <section class="bg-off-white"><div class="container" style="max-width:700px;">
+    <h2 class="section-title text-center">Send Us a Message</h2><div class="divider"></div>
+    <form class="form-modern" onsubmit="event.preventDefault();alert('Thank you! We will be in touch shortly.');">
+      <div class="form-row">
+        <div class="form-group"><label>First Name *</label><input type="text" required placeholder="Your first name"></div>
+        <div class="form-group"><label>Last Name *</label><input type="text" required placeholder="Your last name"></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>Email *</label><input type="email" required placeholder="your@email.com"></div>
+        <div class="form-group"><label>Phone</label><input type="tel" placeholder="+44 7xxx xxx xxx"></div>
+      </div>
+      <div class="form-group"><label>Subject *</label>
+        <select required>
+          <option value="">Select a subject…</option>
+          <option>Product Enquiry</option>
+          <option>Order Status</option>
+          <option>Returns &amp; Exchanges</option>
+          <option>Servicing &amp; Repairs</option>
+          <option>Bespoke Sourcing</option>
+          <option>Corporate / Trade</option>
+          <option>Press / Media</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group"><label>Message *</label><textarea rows="5" required placeholder="How can we help you?"></textarea></div>
+      <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+    </form>
+  </div></section>
+
+  <!-- FAQs -->
+  <section><div class="container" style="max-width:800px;">
+    <span class="section-subtitle">Common Questions</span>
+    <h2 class="section-title text-center">Frequently Asked Questions</h2><div class="divider"></div>
+
+    <div class="faq-tabs" style="display:flex;gap:0.5rem;flex-wrap:wrap;justify-content:center;margin-bottom:2rem;">
+      <button class="btn btn-sm btn-primary" onclick="showFaqTab('all',this)">All</button>
+      <button class="btn btn-sm btn-outline" onclick="showFaqTab('ordering',this)">Ordering</button>
+      <button class="btn btn-sm btn-outline" onclick="showFaqTab('delivery',this)">Delivery</button>
+      <button class="btn btn-sm btn-outline" onclick="showFaqTab('returns',this)">Returns</button>
+      <button class="btn btn-sm btn-outline" onclick="showFaqTab('servicing',this)">Servicing</button>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item" data-category="ordering">
+        <button class="faq-question" onclick="toggleFaq(this)">Are all your watches genuine? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Absolutely. Every timepiece sold by London Watch Klub is guaranteed 100% authentic. Our master horologists individually inspect and authenticate each watch. We provide a Certificate of Authenticity with every purchase, and all pre-owned pieces come with a comprehensive condition report.</p></div>
+      </div>
+      <div class="faq-item" data-category="ordering">
+        <button class="faq-question" onclick="toggleFaq(this)">Do you offer finance options? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Yes, we offer 0% interest finance on purchases over £3,000, with flexible repayment periods of 6, 10, or 12 months. We also offer extended finance up to 48 months at competitive rates. Apply during checkout or speak with a boutique advisor.</p></div>
+      </div>
+      <div class="faq-item" data-category="delivery">
+        <button class="faq-question" onclick="toggleFaq(this)">How is my watch delivered? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>All orders are shipped via fully insured, tracked courier (Royal Mail Special Delivery or DHL Express). UK orders over £500 receive complimentary next-day delivery. International shipping is available to over 40 countries. A signature is required on delivery.</p></div>
+      </div>
+      <div class="faq-item" data-category="delivery">
+        <button class="faq-question" onclick="toggleFaq(this)">Do you ship internationally? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Yes, we ship to over 40 countries worldwide via DHL Express. International orders are fully insured and tracked. Please note that customs duties and taxes may apply depending on your destination and will be the responsibility of the buyer.</p></div>
+      </div>
+      <div class="faq-item" data-category="returns">
+        <button class="faq-question" onclick="toggleFaq(this)">What is your returns policy? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>We offer a 30-day returns policy on all unworn items in their original condition and packaging. Simply contact our team to arrange a prepaid returns label. Refunds are processed within 5 business days of receiving the returned item. Bespoke and engraved pieces are excluded from returns.</p></div>
+      </div>
+      <div class="faq-item" data-category="returns">
+        <button class="faq-question" onclick="toggleFaq(this)">Can I exchange my watch? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Absolutely. If you'd like to exchange for a different model, please contact us within 30 days. We also offer a 12-month upgrade programme — trade in your LHC purchase within the first year and receive its full value toward your next timepiece.</p></div>
+      </div>
+      <div class="faq-item" data-category="servicing">
+        <button class="faq-question" onclick="toggleFaq(this)">Do you offer watch servicing? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Yes. Our Clerkenwell atelier houses WOSTEP-certified watchmakers equipped with the latest Swiss tools and equipment. We offer full mechanical servicing, battery replacements, crystal replacements, bracelet adjustments, water resistance testing, and complete restorations. Purchases over £5,000 include complimentary first servicing.</p></div>
+      </div>
+      <div class="faq-item" data-category="servicing">
+        <button class="faq-question" onclick="toggleFaq(this)">How long does a service take? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>A standard full service typically takes 4–6 weeks, including a thorough inspection, cleaning, lubrication, and timing adjustment. Battery replacements and bracelet adjustments can often be completed while you wait in our boutiques. We provide regular updates throughout the process.</p></div>
+      </div>
+      <div class="faq-item" data-category="ordering">
+        <button class="faq-question" onclick="toggleFaq(this)">Can you source a specific watch for me? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Yes. Our Bespoke Sourcing Service utilises a global network of authorised dealers, private collectors, and auction specialists. Simply tell us the make, model, and your preferred condition and budget, and our team will conduct a dedicated search. There is no charge for this service.</p></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="cta-banner text-center"><div class="container">
+    <h2>Still Have Questions?</h2>
+    <p>Our team would love to hear from you. Call, email, or visit any of our boutiques.</p>
+    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+      <a href="stores.html" class="btn btn-primary">Find a Boutique</a>
+      <a href="appointment.html" class="btn btn-outline">Book a Consultation</a>
+    </div>
+  </div></section>
+
+  <footer class="footer"><div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo-main">London Watch Klub</div><span class="logo-sub">Est. London &bull; Fine Timepieces</span><p>Curated luxury watches, thoughtful service, and expert horological guidance.</p><div class="footer-social"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-tiktok"></i></a><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div>
+      <div><h4>Collections</h4><ul><li><a href="collections.html">Dress Watches</a></li><li><a href="collections.html">Sport Watches</a></li><li><a href="collections.html">Diamond Watches</a></li><li><a href="collections.html">Complications</a></li><li><a href="collections.html">Vintage &amp; Pre-Owned</a></li></ul></div>
+      <div><h4>About</h4><ul><li><a href="about.html">Our Story</a></li><li><a href="about.html">Our Team</a></li><li><a href="about.html">Careers</a></li><li><a href="about.html">Press</a></li></ul></div>
+      <div><h4>Customer Care</h4><ul><li><a href="customer-care.html">Contact Us</a></li><li><a href="customer-care.html">FAQs</a></li><li><a href="customer-care.html">Delivery</a></li><li><a href="customer-care.html">Returns</a></li><li><a href="stores.html">Boutiques</a></li></ul></div>
+      <div><h4>Visit Us</h4><p style="color:rgba(255,255,255,0.5);font-size:0.88rem;">47 New Bond Street<br>Mayfair, London W1S 1DE<br><br>(+44 7447743370)<br>hello@londonwatchklub.com</p></div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 London Watch Klub. All Rights Reserved.</p>
+      <div class="footer-bottom-links"><a href="privacy.html">Privacy</a><a href="cookies.html">Cookies</a><a href="terms.html">Terms</a></div>
+    </div>
+  </div></footer>
+  <script src="js/main.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

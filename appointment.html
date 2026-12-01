@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book an Appointment | London Watch Klub</title>
+  <meta name="description" content="Book a private consultation with our horological experts, in person at any boutique or via video call.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="top-banner">Complimentary servicing on all purchases over £5,000 &mdash; <a href="collections.html">Explore the collection</a></div>
+
+  <header class="header"><div class="container">
+    <a href="index.html" class="logo"><span class="logo-main">London Watch Klub</span><span class="logo-sub">Est. London &bull; Fine Timepieces</span></a>
+    <nav class="nav-main">
+      <a href="index.html">Home</a><a href="collections.html">Collections</a><a href="about.html">Our Story</a><a href="guides.html">Watch Guides</a><a href="customer-care.html">Customer Care</a><a href="stores.html">Boutiques</a><a href="appointment.html" class="active">Book Appointment</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#" title="Search"><i class="fas fa-search"></i></a><a href="#" title="Account"><i class="fas fa-user"></i></a><a href="#" title="Wishlist"><i class="fas fa-heart"></i></a>
+      <button class="mobile-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </div></header>
+
+  <section class="page-header"><div class="container text-center">
+    <span class="section-subtitle">Personalised Service</span>
+    <h1>Book an Appointment</h1>
+    <p>Experience the London Watch Klub difference with a private, one-to-one consultation tailored entirely to you.</p>
+  </div></section>
+
+  <!-- Benefits -->
+  <section><div class="container">
+    <div class="simple-benefits">
+      <span>Expert Guidance</span>
+      <span>Private Viewing</span>
+      <span>Virtual Option</span>
+      <span>No Obligation</span>
+      <span>Completely Free</span>
+    </div>
+  </div></section>
+
+  <!-- Booking Form -->
+  <section class="bg-off-white"><div class="container">
+    <div class="appointment-layout">
+      <div class="appointment-info">
+        <h2 class="section-title">Your Private Consultation</h2>
+        <p>Whether you're searching for the perfect timepiece, need expert advice on building a collection, or simply want to explore — we're here for you.</p>
+        <ul class="simple-list">
+          <li>Sessions last approximately 45–60 minutes</li>
+          <li>Available in-store or via video call</li>
+          <li>Pieces reserved for your viewing</li>
+          <li>Confirmation email with all details</li>
+          <li>Reschedule anytime up to 24 hours before</li>
+        </ul>
+        <p class="contact-line">Prefer to call? <strong>(+44 7447743370)</strong></p>
+      </div>
+      <div>
+        <form class="form-modern" action="https://formsubmit.co/Hello@londonwatchklub.com" method="POST">
+          <input type="hidden" name="_subject" value="New appointment request - London Watch Klub">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_autoresponse" value="Thank you for requesting an appointment with London Watch Klub. We have received your request and will contact you shortly to confirm the details.">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="form-group">
+            <label>Appointment Type *</label>
+            <select name="appointment_type" required>
+              <option value="">Select type…</option>
+              <option>In-Store Consultation</option>
+              <option>Virtual Consultation (Video Call)</option>
+              <option>Watch Servicing Drop-Off</option>
+              <option>Bespoke Sourcing Discussion</option>
+              <option>Corporate / Gift Consultation</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Preferred Boutique *</label>
+            <select name="preferred_boutique" required>
+              <option value="">Select boutique…</option>
+              <option>London — Mayfair (Flagship)</option>
+              <option>London — Knightsbridge</option>
+              <option>London — The City</option>
+              <option>Manchester</option>
+              <option>Edinburgh</option>
+              <option>Birmingham</option>
+              <option>Leeds</option>
+              <option>Bath</option>
+              <option>Virtual (Video Call)</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Preferred Date *</label>
+              <input type="date" name="preferred_date" required id="appointmentDate">
+            </div>
+            <div class="form-group">
+              <label>Preferred Time *</label>
+              <select name="preferred_time" required>
+                <option value="">Select time…</option>
+                <option>10:00 AM</option>
+                <option>10:30 AM</option>
+                <option>11:00 AM</option>
+                <option>11:30 AM</option>
+                <option>12:00 PM</option>
+                <option>12:30 PM</option>
+                <option>1:00 PM</option>
+                <option>1:30 PM</option>
+                <option>2:00 PM</option>
+                <option>2:30 PM</option>
+                <option>3:00 PM</option>
+                <option>3:30 PM</option>
+                <option>4:00 PM</option>
+                <option>4:30 PM</option>
+                <option>5:00 PM</option>
+                <option>5:30 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>First Name *</label><input type="text" name="first_name" required placeholder="Your first name"></div>
+            <div class="form-group"><label>Last Name *</label><input type="text" name="last_name" required placeholder="Your last name"></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>Email *</label><input type="email" name="email" required placeholder="your@email.com"></div>
+            <div class="form-group"><label>Phone *</label><input type="tel" name="phone" required placeholder="+44 7xxx xxx xxx"></div>
+          </div>
+          <div class="form-group">
+            <label>What are you interested in?</label>
+            <select name="interest">
+              <option value="">Select interest…</option>
+              <option>Dress Watches</option>
+              <option>Sport Watches</option>
+              <option>Diamond Watches</option>
+              <option>Complications</option>
+              <option>Vintage &amp; Pre-Owned</option>
+              <option>Gift / Special Occasion</option>
+              <option>General Browse</option>
+              <option>Servicing / Repairs</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Budget Range</label>
+            <select name="budget">
+              <option value="">Select budget…</option>
+              <option>Under £5,000</option>
+              <option>£5,000 – £10,000</option>
+              <option>£10,000 – £25,000</option>
+              <option>£25,000 – £50,000</option>
+              <option>Over £50,000</option>
+              <option>Prefer not to say</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Additional Notes</label>
+            <textarea name="additional_notes" rows="4" placeholder="Tell us about any specific watches, brands, or requirements you have in mind…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Confirm Appointment</button>
+          <p class="form-footnote">Your booking details will be forwarded to London Watch Klub via FormSubmit to arrange your appointment. A confirmation email will be sent to you. See our <a href="privacy.html">Privacy Policy</a>.</p>
+        </form>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- Testimonials -->
+  <section><div class="container text-center">
+    <span class="section-subtitle">Client Experiences</span>
+    <h2 class="section-title">What to Expect</h2><div class="divider"></div>
+    <div class="testimonials-slider">
+      <div class="testimonial-card"><p class="testimonial-text">"From the moment I walked in, I felt like the only client in the world. Marcus spent over an hour helping me understand complications, and I left with the perfect perpetual calendar."</p><div class="testimonial-author">David K.<span>In-Store — Mayfair</span></div></div>
+      <div class="testimonial-card"><p class="testimonial-text">"I was nervous about buying online, but the virtual consultation put me completely at ease. They held the watch up to the camera, explained every detail, and the delivery was immaculate."</p><div class="testimonial-author">Emma W.<span>Virtual Consultation</span></div></div>
+      <div class="testimonial-card"><p class="testimonial-text">"I booked a session for my husband's birthday surprise. The team were wonderfully discreet and helped me choose a Navigator GMT he absolutely adores. The engraving was perfect."</p><div class="testimonial-author">Rebecca L.<span>In-Store — Edinburgh</span></div></div>
+    </div>
+  </div></section>
+
+  <footer class="footer"><div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="logo-main">London Watch Klub</div><span class="logo-sub">Est. London &bull; Fine Timepieces</span><p>Curated luxury watches, thoughtful service, and expert horological guidance.</p><div class="footer-social"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-tiktok"></i></a><a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div>
+      <div><h4>Collections</h4><ul><li><a href="collections.html">Dress Watches</a></li><li><a href="collections.html">Sport Watches</a></li><li><a href="collections.html">Diamond Watches</a></li><li><a href="collections.html">Complications</a></li><li><a href="collections.html">Vintage &amp; Pre-Owned</a></li></ul></div>
+      <div><h4>About</h4><ul><li><a href="about.html">Our Story</a></li><li><a href="about.html">Our Team</a></li><li><a href="about.html">Careers</a></li><li><a href="about.html">Press</a></li></ul></div>
+      <div><h4>Customer Care</h4><ul><li><a href="customer-care.html">Contact Us</a></li><li><a href="customer-care.html">FAQs</a></li><li><a href="customer-care.html">Delivery</a></li><li><a href="customer-care.html">Returns</a></li><li><a href="stores.html">Boutiques</a></li></ul></div>
+      <div><h4>Visit Us</h4><p style="color:rgba(255,255,255,0.5);font-size:0.88rem;">47 New Bond Street<br>Mayfair, London W1S 1DE<br><br>(+44 7447743370)<br>hello@londonwatchklub.com</p></div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 London Watch Klub. All Rights Reserved.</p>
+      <div class="footer-bottom-links"><a href="privacy.html">Privacy</a><a href="cookies.html">Cookies</a><a href="terms.html">Terms</a></div>
+    </div>
+  </div></footer>
+  <script src="js/main.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
