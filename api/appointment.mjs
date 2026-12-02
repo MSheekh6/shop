@@ -5,7 +5,6 @@ const ALLOWED_ORIGIN = 'https://londonwatchklub.com';
 
 const requiredFields = [
   'appointment_type',
-  'preferred_boutique',
   'preferred_date',
   'preferred_time',
   'first_name',
@@ -16,7 +15,6 @@ const requiredFields = [
 
 const fieldLimits = {
   appointment_type: 120,
-  preferred_boutique: 120,
   preferred_date: 10,
   preferred_time: 30,
   first_name: 100,
@@ -120,7 +118,6 @@ export default async function handler(req, res) {
 
   const appointmentDetails = [
     `Appointment type: ${values.appointment_type}`,
-    `Preferred boutique: ${values.preferred_boutique}`,
     `Preferred date: ${values.preferred_date}`,
     `Preferred time: ${values.preferred_time}`,
     `Name: ${values.first_name} ${values.last_name}`,
