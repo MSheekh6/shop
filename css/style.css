@@ -190,6 +190,32 @@ section { padding: 5rem 0; }
 .breadcrumbs a:hover { color: var(--color-accent); }
 .breadcrumbs span { color: var(--color-accent); }
 
+.sell-intro { background: var(--color-primary); padding: 4rem 0 3rem; }
+.sell-intro .section-subtitle { text-align: center; }
+.sell-intro h1 { color: var(--color-white); text-align: center; margin-bottom: 0.8rem; }
+.sell-intro > .container > p { color: rgba(255,255,255,0.7); text-align: center; max-width: 680px; margin: 0 auto; }
+.sell-process { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.2); }
+.sell-process-step { display: flex; gap: 1rem; align-items: flex-start; }
+.sell-process-step > span, .sell-detail-step > span { color: var(--color-accent); font-family: var(--font-heading); font-size: 1.5rem; line-height: 1.2; }
+.sell-process-step h2 { color: var(--color-white); font: 500 1rem var(--font-body); margin-bottom: 0.5rem; }
+.sell-process-step p { color: rgba(255,255,255,0.65); font-size: 0.9rem; margin: 0; }
+.sell-details { padding: 3rem 0 4rem; }
+.sell-details-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 4rem; align-items: center; margin-top: 2rem; }
+.sell-detail-step { display: flex; gap: 1.2rem; padding: 1.2rem 0; border-top: 1px solid var(--color-light-grey); }
+.sell-detail-step h3 { font: 500 1rem var(--font-body); margin-bottom: 0.35rem; }
+.sell-detail-step p { font-size: 0.88rem; margin: 0; }
+.sell-contact-card { background: var(--color-primary); color: var(--color-white); padding: 2rem; }
+.sell-contact-card h3 { color: var(--color-white); font-family: var(--font-accent); font-size: 1.6rem; margin-bottom: 0.6rem; }
+.sell-contact-card > p { color: rgba(255,255,255,0.7); font-size: 0.9rem; }
+.sell-contact-card ul { margin: 1rem 0 1.2rem; }
+.sell-contact-card li { color: rgba(255,255,255,0.85); font-size: 0.88rem; margin-bottom: 0.5rem; }
+.sell-contact-card li i { color: var(--color-accent); margin-right: 0.6rem; }
+.sell-contact-card .btn { display: block; width: 100%; margin-top: 0.7rem; }
+.sell-contact-card .btn-white { color: var(--color-primary); }
+.sell-contact-card .sell-call-button { color: var(--color-white); border-color: rgba(255,255,255,0.55); }
+.sell-email { display: block; text-align: center; margin-top: 1rem; color: rgba(255,255,255,0.75); font-size: 0.85rem; }
+.sell-email:hover { color: var(--color-white); }
+
 .form-group { margin-bottom: 1.5rem; }
 .form-group label { display: block; font-size: 0.85rem; font-weight: 500; margin-bottom: 0.4rem; color: var(--color-primary); }
 .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px 16px; border: 1px solid var(--color-light-grey); border-radius: var(--border-radius); font-family: var(--font-body); font-size: 0.9rem; transition: var(--transition); background: var(--color-white); }
@@ -255,6 +281,7 @@ section { padding: 5rem 0; }
   .hero-visual { display: none; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .appointment-grid { grid-template-columns: 1fr; }
+  .sell-details-grid { gap: 2rem; }
 }
 @media (max-width: 768px) {
   .nav-main { display: none; }
@@ -266,6 +293,8 @@ section { padding: 5rem 0; }
   .hero { height: 70vh; }
   section { padding: 3.5rem 0; }
   .collection-scroll { grid-template-columns: repeat(2, 1fr); }
+  .sell-process, .sell-details-grid { grid-template-columns: 1fr; }
+  .sell-process { gap: 1.5rem; }
 }
 @media (max-width: 480px) {
   .collection-scroll { grid-template-columns: 1fr; }
