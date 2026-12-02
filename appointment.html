@@ -57,10 +57,7 @@
         <p class="contact-line">Prefer to call? <strong>(+44 7447743370)</strong></p>
       </div>
       <div>
-        <form class="form-modern" action="https://formsubmit.co/londonwatchklub@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="New appointment request - London Watch Klub">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_autoresponse" value="Thank you for requesting an appointment with London Watch Klub. We have received your request and will contact you shortly to confirm the details.">
+        <form class="form-modern" action="/api/appointment" method="POST" id="appointmentForm">
           <div class="form-group">
             <label>Appointment Type *</label>
             <select name="appointment_type" required>
@@ -154,7 +151,8 @@
             <textarea name="additional_notes" rows="4" placeholder="Tell us about any specific watches, brands, or requirements you have in mind…"></textarea>
           </div>
           <button type="submit" class="btn btn-primary" style="width:100%;">Confirm Appointment</button>
-          <p class="form-footnote">Your booking details will be forwarded to London Watch Klub via FormSubmit to arrange your appointment. A confirmation email will be sent to you. See our <a href="privacy.html">Privacy Policy</a>.</p>
+          <p class="form-footnote" id="appointmentStatus" role="status" aria-live="polite"></p>
+          <p class="form-footnote">Your request will be sent securely to our appointments team. We’ll email you to confirm availability. See our <a href="privacy.html">Privacy Policy</a>.</p>
         </form>
       </div>
     </div>
@@ -186,5 +184,6 @@
   </div></footer>
   <script src="js/main.js"></script>
   <script src="js/app.js"></script>
+  <script src="js/appointment.js"></script>
 </body>
 </html>
