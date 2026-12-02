@@ -1,0 +1,11 @@
+{
+  "name": "london-watch-klub-site",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.3"
+  }
+}

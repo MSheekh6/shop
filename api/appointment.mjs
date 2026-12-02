@@ -1,5 +1,6 @@
+import nodemailer from 'nodemailer';
+
 const OWNER_EMAIL = 'londonwatchklub@gmail.com';
-const RESEND_ENDPOINT = 'https://api.resend.com/emails';
 
 const requiredFields = [
   'appointment_type',
@@ -65,36 +66,31 @@ function readForm(body) {
   return { values };
 }
 
-async function sendEmail(apiKey, from, payload) {
-  const response = await fetch(RESEND_ENDPOINT, {
-    method: 'POST',
-    headers: {
-      'Authorization': `Bearer ${apiKey}`,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify({ from, ...payload })
-  });
-
-  if (!response.ok) {
-    console.error(`Resend email request failed with status ${response.status}.`);
-  }
-  return response.ok;
-}
-
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST');
     return res.status(405).json({ error: 'Method not allowed.' });
   }
 
-  const apiKey = process.env.RESEND_API_KEY;
-  const from = process.env.RESEND_FROM_EMAIL;
-  if (!apiKey || !from) {
-    console.error('Appointment email service is missing RESEND_API_KEY or RESEND_FROM_EMAIL.');
+  const gmailUser = process.env.GMAIL_USER;
+  const gmailAppPassword = process.env.GMAIL_APP_PASSWORD;
+  if (!gmailUser || !gmailAppPassword) {
+    console.error('Appointment email service is missing GMAIL_USER or GMAIL_APP_PASSWORD.');
     return res.status(503).json({
-      error: 'Appointment email is not configured yet. Please call us to arrange your appointment.'
+      error: 'Gmail appointment email is not configured yet. Please call us to arrange your appointment.'
     });
   }
+
+  const transporter = nodemailer.createTransport({
+    service: 'gmail',
+    auth: {
+      user: gmailUser,
+      pass: gmailAppPassword.replace(/\s/g, '')
+    },
+    connectionTimeout: 15000,
+    greetingTimeout: 15000,
+    socketTimeout: 20000
+  });
 
   const { values, error } = readForm(req.body);
   if (error) {
@@ -114,22 +110,19 @@ export default async function handler(req, res) {
     `Additional notes: ${values.additional_notes || 'None'}`
   ].join('\n');
 
-  let ownerEmailSent;
   try {
-    ownerEmailSent = await sendEmail(apiKey, from, {
-      to: [OWNER_EMAIL],
-      reply_to: values.email,
+    await transporter.sendMail({
+      from: { name: 'London Watch Klub Appointments', address: gmailUser },
+      to: OWNER_EMAIL,
+      replyTo: values.email,
       subject: 'New appointment request - London Watch Klub',
       text: appointmentDetails
     });
   } catch (sendError) {
-    console.error('Appointment notification request failed:', sendError.message);
-    return res.status(502).json({
-      error: 'We could not send your request right now. Please try again or call +44 7447743370.'
+    console.error('Appointment notification email failed:', {
+      code: sendError.code || 'UNKNOWN',
+      responseCode: sendError.responseCode || null
     });
-  }
-
-  if (!ownerEmailSent) {
     return res.status(502).json({
       error: 'We could not send your request right now. Please try again or call +44 7447743370.'
     });
@@ -137,13 +130,19 @@ export default async function handler(req, res) {
 
   let confirmationEmailSent = false;
   try {
-    confirmationEmailSent = await sendEmail(apiKey, from, {
-      to: [values.email],
+    await transporter.sendMail({
+      from: { name: 'London Watch Klub Appointments', address: gmailUser },
+      to: values.email,
+      replyTo: OWNER_EMAIL,
       subject: 'We received your appointment request - London Watch Klub',
       text: 'Thank you for contacting London Watch Klub. We have received your appointment request. This is not yet a confirmed booking; our team will contact you shortly to confirm availability.'
     });
+    confirmationEmailSent = true;
   } catch (sendError) {
-    console.error('Appointment confirmation email request failed:', sendError.message);
+    console.error('Appointment confirmation email failed:', {
+      code: sendError.code || 'UNKNOWN',
+      responseCode: sendError.responseCode || null
+    });
   }
 
   return res.status(200).json({
