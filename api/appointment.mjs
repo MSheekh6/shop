@@ -1,6 +1,7 @@
 import nodemailer from 'nodemailer';
 
 const OWNER_EMAIL = 'londonwatchklub@gmail.com';
+const ALLOWED_ORIGIN = 'https://londonwatchklub.com';
 
 const requiredFields = [
   'appointment_type',
@@ -67,6 +68,26 @@ function readForm(body) {
 }
 
 export default async function handler(req, res) {
+  const origin = req.headers?.origin;
+  if (origin === ALLOWED_ORIGIN) {
+    res.setHeader('Access-Control-Allow-Origin', ALLOWED_ORIGIN);
+    res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Accept');
+    res.setHeader('Access-Control-Max-Age', '86400');
+    res.setHeader('Vary', 'Origin');
+  }
+
+  if (req.method === 'OPTIONS') {
+    if (origin !== ALLOWED_ORIGIN) {
+      return res.status(403).end();
+    }
+    return res.status(204).end();
+  }
+
+  if (origin !== ALLOWED_ORIGIN) {
+    return res.status(403).json({ error: 'Origin not allowed.' });
+  }
+
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST');
     return res.status(405).json({ error: 'Method not allowed.' });
